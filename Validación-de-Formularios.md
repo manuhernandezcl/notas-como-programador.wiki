@@ -4,12 +4,12 @@ Compartir distintos escenarios de validación de formularios RUT chileno, email 
 
 Tenemos 3 escenarios para este dato:
 
-* validar el formato
-* validar si el rut chileno es valido
-* formatear Rut
+* Validar formato
+* Validar si el rut chileno es valido
+* Formatear Rut
 
 
-## Validar el formato
+## Validar formato
 
 ### Patrones REGEX
 
