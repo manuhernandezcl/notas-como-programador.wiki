@@ -1,4 +1,4 @@
-Compartir distintos escenarios de validación de formularios RUT chileno, email , otros..
+Validación de campos mas frecuentes en formularios
 
 # RUT Chileno
 
