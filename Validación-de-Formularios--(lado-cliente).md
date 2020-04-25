@@ -5,7 +5,7 @@ Validación de campos mas frecuentes en formularios
 Tenemos 3 escenarios para este dato:
 
 * Validar formato
-* Validar si el rut chileno es valido
+* Validar si el RUT chileno es válido(aunque cumpla el formato)
 * Formatear Rut
 
 
