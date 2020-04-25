@@ -9,7 +9,7 @@ Tenemos 3 escenarios para este dato:
 * formatear Rut
 
 
-## Validación REGEX
+## Patrón REGEX
 `[0-9]{3,8}-[0-9kK]{1} `
 * [0-9]  : solo caracteres numéricos entre 0 y 9 (0123456789)
 * {3,8}  : entre 3 y 8 dígitos
@@ -17,4 +17,6 @@ Tenemos 3 escenarios para este dato:
 * [0-9kK]: caracteres numéricos o k(minus) y K(Mayus)
 
 
- 
+###Validación HTMLv5
+
+###Validación Javascript
