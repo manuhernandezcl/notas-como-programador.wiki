@@ -29,12 +29,9 @@ _11222333-4 | 1222333-4 | 11222333-k | 7222333-K_
 
 
 
-### Validación HTML5
-1. Agregamos el atributo "pattern" y el regex
-2. Agregamos el atributo "title" y el mensaje que queremos que se muestre sino se cumple el patrón
-
+### Validación HTML5 ([Demo](https://jsfiddle.net/manu_hernandez/3u56gjry/) - link abre en la misma pestaña)
 `<input type="text" required  pattern="[0-9]{3,8}-[0-9kK]{1}" title=" ingrese rut valido:11222333-4">`
 
-[Demo](https://jsfiddle.net/manu_hernandez/3u56gjry/)
+
 
 ### Validación Javascript
