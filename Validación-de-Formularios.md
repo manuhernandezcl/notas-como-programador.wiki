@@ -18,7 +18,13 @@ Tenemos 3 escenarios para este dato:
 * (-)    : un guion (en duro )
 * [0-9kK]: solo caracteres numéricos o la letra k (minúscula o mayúscula)
 
+Valores permitidos:
+* 12345678-9
+* 12345678-k
+* 12345678-K
+* 2345678-9
+
 
 ### Validación HTML5
-`<input type="text" placeholder="12345678-9`>
+`<input type="text" required  pattern="[0-9]{3,8}-[0-9kK]{1}" title=" ingrese rut valido:11222333-4">`>
 ### Validación Javascript
