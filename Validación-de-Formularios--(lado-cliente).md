@@ -35,5 +35,6 @@ _11222333-4 | 1222333-4 | 11222333-k | 7222333-K_
 
 `<input type="text" required  pattern="[0-9]{3,8}-[0-9kK]{1}" title=" ingrese rut valido:11222333-4">`
 
+[Demo](https://jsfiddle.net/manu_hernandez/3u56gjry/)
 
 ### Validación Javascript
