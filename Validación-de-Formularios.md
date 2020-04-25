@@ -11,20 +11,29 @@ Tenemos 3 escenarios para este dato:
 
 ## Validar el formato
 
-### Patrón REGEX
-`[0-9]{3,8}-[0-9kK]{1} `
-* [0-9]  : solo caracteres numéricos entre 0 y 9 (0123456789)
-* {3,8}  : entre 3 y 8 dígitos
-* (-)    : un guion (en duro )
-* [0-9kK]: solo caracteres numéricos o la letra k (minúscula o mayúscula)
+### Patrones REGEX
 
-Valores permitidos:
-* 12345678-9
-* 12345678-k
-* 12345678-K
-* 2345678-9
+
+
+RUT con puntos y con guion: 
+`([0-9]{1,2}).([0-9]{3}).([0-9]{3})-[0-9kK]{1} `
+ _11.222.333-4 | 7.222.333-4 | 11.222.333-k | 7.222.333-K_
+
+RUT sin puntos y sin guion: 
+`[0-9]{3,8}[0-9kK]{1}`
+_112223334 | 12223334  | 11222333k | 7222333K_
+
+RUT sin puntos y con guion: 
+`[0-9]{3,8}-[0-9kK]{1}`
+_11222333-4 | 1222333-4 | 11222333-k | 7222333-K_
+
 
 
 ### Validación HTML5
-`<input type="text" required  pattern="[0-9]{3,8}-[0-9kK]{1}" title=" ingrese rut valido:11222333-4">`>
+1. Agregamos el atributo "pattern" y el regex
+2. Agregamos el atributo "title" y el mensaje que queremos que se muestre sino se cumple el patrón
+
+`<input type="text" required  pattern="[0-9]{3,8}-[0-9kK]{1}" title=" ingrese rut valido:11222333-4">`
+
+
 ### Validación Javascript
