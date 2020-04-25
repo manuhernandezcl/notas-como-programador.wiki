@@ -1,6 +1,6 @@
 Compartir distintos escenarios de validación de formularios RUT chileno, email , otros..
 
-#RUT CHILENO
+# RUT Chileno
 
 Tenemos 3 escenarios para este dato:
 
